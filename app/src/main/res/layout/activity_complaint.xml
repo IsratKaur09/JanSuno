@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JanSuno"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2878B5"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create a Complaint"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:textColor="#173B57"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tell us about the problem you are facing."
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="7dp"
+            android:layout_marginBottom="22dp"/>
+
+        <!-- Category -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complaint Category"
+            android:textColor="#173B57"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+        <EditText
+            android:id="@+id/etCategory"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Selected category"
+            android:padding="12dp"
+            android:backgroundTint="#2878B5"
+            android:focusable="false"
+            android:clickable="false"
+            android:textColor="#173B57"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Title -->
+
+        <!-- Photo Upload -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload a Picture"
+            android:textColor="#173B57"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add a photo of the issue to help us understand it better."
+            android:textColor="#64748B"
+            android:textSize="13sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#F2F7FC"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/ivComplaintPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                android:contentDescription="Selected complaint photo"/>
+
+            <TextView
+                android:id="@+id/tvPhotoIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📷"
+                android:textSize="42sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add a photo"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#173B57"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Show us the problem"
+                android:textSize="13sp"
+                android:textColor="#64748B"
+                android:layout_marginTop="4dp"/>
+
+            <Button
+                android:id="@+id/btnUploadPhoto"
+                android:layout_width="180dp"
+                android:layout_height="48dp"
+                android:text="Choose Photo"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2878B5"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complaint Title"
+            android:textColor="#173B57"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="22dp"/>
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Enter a short title"
+            android:padding="12dp"
+            android:backgroundTint="#2878B5"
+            android:inputType="textCapSentences"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Describe the Problem"
+            android:textColor="#173B57"
+            android:textStyle="bold"
+            android:textSize="15sp"/>
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Explain your problem in detail..."
+            android:gravity="top"
+            android:padding="12dp"
+            android:backgroundTint="#2878B5"
+            android:inputType="textCapSentences|textMultiLine"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"/>
+
+
+        <!-- Location -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complaint Location"
+            android:textColor="#173B57"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Village, ward, landmark"
+            android:padding="12dp"
+            android:backgroundTint="#2878B5"
+            android:inputType="textCapSentences"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Submit -->
+        <Button
+            android:id="@+id/btnSubmitComplaint"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Submit Complaint"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2878B5"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your complaint matters. We are here to listen."
+            android:textColor="#64748B"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

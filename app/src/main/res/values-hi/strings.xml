@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">जनसुनो</string>
+
+    <!-- Login Screen -->
+    <string name="welcome">जनसुनो में आपका स्वागत है</string>
+    <string name="tagline">आपकी आवाज़। आपका गाँव। आपके अधिकार।</string>
+    <string name="email">ईमेल पता</string>
+    <string name="email_hint">अपना ईमेल पता दर्ज करें</string>
+    <string name="password">पासवर्ड</string>
+    <string name="password_hint">अपना पासवर्ड दर्ज करें</string>
+    <string name="login">लॉग इन करें</string>
+    <string name="register">खाता नहीं है? रजिस्टर करें</string>
+    <string name="forgot_password">पासवर्ड भूल गए?</string>
+    <string name="admin_login">पंचायत एडमिन लॉग इन</string>
+    <string name="english">English</string>
+    <string name="hindi">हिंदी</string>
+
+    <!-- Categories -->
+    <string name="what_help">हम आपकी कैसे मदद कर सकते हैं?</string>
+    <string name="cleaning">सफाई और स्वच्छता</string>
+    <string name="healthcare">स्वास्थ्य सेवा</string>
+    <string name="water">पानी की आपूर्ति</string>
+    <string name="roads">सड़क और बुनियादी ढाँचा</string>
+    <string name="electricity">बिजली और स्ट्रीट लाइट</string>
+    <string name="general">सामान्य शिकायत</string>
+
+    <!-- Complaint Form -->
+    <string name="create_complaint">शिकायत दर्ज करें</string>
+    <string name="title">शिकायत का शीर्षक</string>
+    <string name="description">शिकायत का विवरण</string>
+    <string name="upload_photo">फोटो अपलोड करें</string>
+    <string name="location">स्थान</string>
+    <string name="submit">शिकायत जमा करें</string>
+
+</resources>
+

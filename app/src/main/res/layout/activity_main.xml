@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="28dp">
+
+    <!-- JanSuno Village Logo -->
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:src="@drawable/government"
+        android:contentDescription="JanSuno Village Logo"
+        android:scaleType="fitCenter"/>
+
+    <!-- Application Name -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="JanSuno"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        android:textColor="#173B57"
+        android:layout_marginTop="20dp"/>
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Voice. Your Village.\nYour Rights."
+        android:textSize="16sp"
+        android:textColor="#2878B5"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Blue Divider -->
+    <View
+        android:layout_width="55dp"
+        android:layout_height="3dp"
+        android:background="#2878B5"
+        android:layout_marginTop="28dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="A Digital Complaint System\nfor Our Panchayat"
+        android:textSize="14sp"
+        android:textColor="#64748B"
+        android:gravity="center"
+        android:textAlignment="center"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

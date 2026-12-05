@@ -1,0 +1,37 @@
+
+<resources>
+    <string name="app_name">JanSuno</string>
+
+    <!-- Login Screen -->
+    <string name="welcome">Welcome to JanSuno</string>
+    <string name="tagline">Your Voice. Your Village. Your Rights.</string>
+    <string name="email">Email Address</string>
+    <string name="email_hint">Enter your email address</string>
+    <string name="password">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="login">Login</string>
+    <string name="register">Don\'t have an account? Register</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="admin_login">Panchayat Admin Login</string>
+    <string name="english">English</string>
+    <string name="hindi">हिंदी</string>
+
+    <!-- Categories -->
+    <string name="what_help">What can we help you with?</string>
+    <string name="cleaning">Cleaning and Sanitation</string>
+    <string name="healthcare">Healthcare</string>
+    <string name="water">Water Supply</string>
+    <string name="roads">Roads and Infrastructure</string>
+    <string name="electricity">Electricity and Street Lights</string>
+    <string name="general">General Complaint</string>
+
+    <!-- Complaint Form -->
+    <string name="create_complaint">Create Complaint</string>
+    <string name="title">Complaint Title</string>
+    <string name="description">Complaint Description</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="location">Location</string>
+    <string name="submit">Submit Complaint</string>
+
+</resources>
+
